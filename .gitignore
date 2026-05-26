@@ -1,0 +1,5 @@
+.env
+data.db
+zav.db
+zav.db?mode
+target/

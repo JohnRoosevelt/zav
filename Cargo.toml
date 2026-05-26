@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "server",
+    "cli",
+    "web",
+]
+resolver = "2"
